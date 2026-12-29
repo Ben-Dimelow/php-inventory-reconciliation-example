@@ -1,0 +1,6 @@
+[
+  {"id":"demo-001","sku":"DEMO-SWITCH","revision":1,"quantity":12},
+  {"id":"demo-002","sku":"DEMO-ROUTER","revision":1,"quantity":3},
+  {"id":"demo-003","sku":"DEMO-SWITCH","revision":2,"quantity":8},
+  {"id":"demo-004","sku":"DEMO-SWITCH","revision":1,"quantity":12}
+]
